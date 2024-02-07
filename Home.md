@@ -4,15 +4,16 @@ Welcome to the NetNZ Computer Science and Programming teaching2022 wiki!
 Python Revision
 | Week | Content |
 | ---- | ------- |
-| T1W1 | Variables, Operators & Turtles |
-| T1W2 | Functions, Conditionals, Fruitful functions |
-| T1W3 | Functions, Conditionals, Fruitful functions continued |
-| T1W4 |Iteration (for/while loops) |
-| T1 W5 | Strings |
-| T1 W6 | Tuples & Lists |
-| T1 W7 | Files |
-| T1 W8 | Classes and Objects  |
-| T1 W9 | Classes and Objects continued |
+| T1 W1 | Variables, Operators & Turtles |
+| T1 W2 | Functions, Conditionals, Fruitful functions |
+| T1 W3 |Iteration (for/while loops) |
+| T1 W4 | Strings |
+| T1 W5 | Tuples & Lists |
+| T1 W6 | Files |
+| T1 W7 | Classes and Objects  |
+| T1 W8 | Classes and Objects continued |
+| T1 W9 | Flask introduction |
+| T1 W10 | Flask part 2 |
 
 
 ### Resources for Term 1
