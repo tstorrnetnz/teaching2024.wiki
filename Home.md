@@ -53,4 +53,8 @@ The externals (quick reminder 2 times 3 credits), is a DCAT (digital test at sch
 ## Term 4 Overview
 
 Wrap up and external assessments.
+| AS number | Title | Credits | Type/link to NZQA |
+|-----|-----|-----|-----|
+| 91908 | Analyse an area of computer science | 3 credits | [External (NZQA)](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91908.pdf) |
+| 91909 | Present a reflective analysis of developing a digital outcome | 3 credits | [External (NZQA)](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91909.pdf) |
 
