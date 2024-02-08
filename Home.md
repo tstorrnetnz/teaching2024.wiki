@@ -1,4 +1,4 @@
-Welcome to the NetNZ Computer Science and Programming teaching2022 wiki!
+Welcome to the NetNZ Computer Science and Programming teaching 2024 wiki!
 
 ## Term 1 Overview
 Python Revision
