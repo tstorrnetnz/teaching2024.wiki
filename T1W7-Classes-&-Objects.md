@@ -1,3 +1,5 @@
+## Introduction
+
 This week we will take a look at a concept that is the foundation of modern computer programming, classes and objects. Some of the ideas in this topic can be quite complicated and subtle, so don't be concerned if it takes awhile to understand it.
 
 At its most simple, classes are a way of creating a custom data type that holds all the data about a "something" e.g. a single person, along with the functions needed to access, change and manipulate the data. An object is the name given to an instance of a class - for example a person called "Trevor".
@@ -17,9 +19,9 @@ Using this repl as a guide:
 1. Create three instances (people). Use the setter and getter methods to change the values in your people.
 1. Repeat this for books - have at least five books and include the relevant details. Change the values of some of the books.
 
-Classes and Objects continued
+## Classes and Objects  - combining with reading files
 
-Following on from the previous week, we will look a little further at how to use classes and objects. We will learn how to code classes in a separate file, make a list of obects (instances of a class), read a text file into a class and search through the list.
+Following on from the previous week, we will look a little further at how to use classes and objects. We will learn how to code classes in a separate file, make a list of objects (instances of a class), read a text file into a class and search through the list.
 
 This will mean that you can use a text or comma separated value (CSV) file as your source of data, and load the information into your program in a way that is efficient, safe and easy to access.
 
