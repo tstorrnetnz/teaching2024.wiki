@@ -9,4 +9,34 @@ The couple of videos below describe what a relational database is. You will need
 
 [Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw) (5 mins)
 
-To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, we need to create it.
+To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, we need to create it. SQLite is a database that is commonly used for creating smallish databases in applications.
+
+## SQLAlchemy
+
+This is really cool! SQLAlchemy is a python module that maps classes to a SQLite database meaning that you can use create and use the database directly from Python. It is soooooo useful and I expect many of you will use this in your projects.
+
+To get started in SQLAlchemy, follow this tutorial, but with the following notes/modifications to use it in repl.it
+
+Tutorial URL [https://www.youtube.com/watch?v=AKQ3XEDI9Mw](https://www.youtube.com/watch?v=AKQ3XEDI9Mw)
+**Setup to use SQLAlchemy in Repl.it**
+
+1. Create a new repl python project.
+1. In the shell for the project type `poetry add git+https://github.com/noneofyourbusiness1415252/replit-py
+` and press enter - the shell should be next to the console.
+1. Click on the packages icon in repl.it, search for sqlalchemy and install it
+
+A few changes to the code - the imports should look like below
+
+`from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR`
+
+
+`from sqlalchemy.orm import declarative_base  //change here`
+
+
+`from sqlalchemy.orm import sessionmaker`
+
+Watch out for indentation in the People class.
+
+You will need to delete the database file between each run of the program.
+
+[My completed tutorial can be found here.](https://replit.com/@trevorstorr/sqlalchemytest-2#main.py)
