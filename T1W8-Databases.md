@@ -40,6 +40,14 @@ You will need to delete the database file between each run of the program.
 
 [My completed tutorial can be found here.](https://replit.com/@trevorstorr/sqlalchemytest-2#main.py)
 
+## Documentation
+
+[SQLAlchemy simeple overview with examples](https://pythonmania.org/how-to-use-sqlalchemy-an-in-depth-guide-with-examples/)
+[SQLAlchemy homepage](https://docs.sqlalchemy.org/en/20/)
+[SQLAlchemy ORM Query examples](https://www.geeksforgeeks.org/sqlalchemy-orm-query/)
+[SQLAchemy database queries](https://hackersandslackers.com/database-queries-sqlalchemy-orm/)
+
+
 ## For you to do
 Try designing and creating two databases:
 1. A database for a music collection for friends to share music
