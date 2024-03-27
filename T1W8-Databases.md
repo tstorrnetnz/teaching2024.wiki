@@ -42,7 +42,7 @@ You will need to delete the database file between each run of the program.
 
 ## Documentation
 
-[SQLAlchemy simeple overview with examples](https://pythonmania.org/how-to-use-sqlalchemy-an-in-depth-guide-with-examples/)
+[SQLAlchemy simple overview with examples](https://pythonmania.org/how-to-use-sqlalchemy-an-in-depth-guide-with-examples/)
 
 [SQLAlchemy homepage](https://docs.sqlalchemy.org/en/20/)
 
