@@ -43,9 +43,13 @@ You will need to delete the database file between each run of the program.
 ## Documentation
 
 [SQLAlchemy simeple overview with examples](https://pythonmania.org/how-to-use-sqlalchemy-an-in-depth-guide-with-examples/)
+
 [SQLAlchemy homepage](https://docs.sqlalchemy.org/en/20/)
+
 [SQLAlchemy ORM Query examples](https://www.geeksforgeeks.org/sqlalchemy-orm-query/)
+
 [SQLAchemy database queries](https://hackersandslackers.com/database-queries-sqlalchemy-orm/)
+
 
 
 ## For you to do
