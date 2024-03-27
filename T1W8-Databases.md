@@ -3,8 +3,6 @@ Your project will store data in some form or other. For example, you may include
 
 When designed correctly, a database can manage complex information easily. Repl (and Python) have many tools for managing databases, so it may be something you wish to use. If so, a simple relational database is what you will probably need.
 
-## Introduction
-
 The couple of videos below describe what a relational database is. You will need to watch these, so that you can begin to decide if they will be useful to you.
 
 [ Flat File vs Relational Database Models ](https://www.youtube.com/watch?v=B-l3VQuxYrs) (2 mins)
