@@ -8,3 +8,5 @@ The couple of videos below describe what a relational database is. You will need
 [ Flat File vs Relational Database Models ](https://www.youtube.com/watch?v=B-l3VQuxYrs) (2 mins)
 
 [Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw) (5 mins)
+
+To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, we need to create it.
