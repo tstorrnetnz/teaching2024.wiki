@@ -10,10 +10,6 @@ The couple of videos below describe what a relational database is. You will need
 [Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw) (5 mins)
 
 To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, we need to create it. SQLite is a database that is commonly used for creating smallish databases in applications.
-## For you to do
-Try designing and creating two databases:
-1. A database for a music collection for friends to share music
-1. A database for a library that lends out books
 
 ## SQLAlchemy
 
@@ -44,3 +40,8 @@ Watch out for indentation in the People class.
 You will need to delete the database file between each run of the program.
 
 [My completed tutorial can be found here.](https://replit.com/@trevorstorr/sqlalchemytest-2#main.py)
+
+## For you to do
+Try designing and creating two databases:
+1. A database for a music collection for friends to share music
+1. A database for a library that lends out books
