@@ -5,18 +5,23 @@ We are very close to having the technical/code to make a working website. So far
 1. Learned about L3 Python including classes and reading/writing to files
 1. Followed a tutorial on SQLAlchemy that allows you to create and manage a SQL database using only Python code, as well as create objects (of classes from entries in the database). [Link to SQL notes here.](https://github.com/tstorrnetnz/teaching2023/wiki/T2-W2-Databases#sqlalchemy)
 
-We now need to complete a tutorial that used Flask and a SQLite database to read data from the database and display it on web pages in Repl. [Python Flask tutorial](https://docs.google.com/document/d/1bM1MES_27XFF7hoHZEr7GCqr2WogTSGDEYFBxDf7z5g/edit#heading=h.7b9b5zyrfapf)
-
 To be ready for your assessment we also need to be able to:
-1. Take input from a web page so that it changes/edits data in the database.
+1. Take input from a web page so that it changes/edits data in the database. This uses Python Flask
 1. Use more complex web page design
 1. Improve our project management skills
 
 ## Combining Flask and SQLAlchemy
 
+## For you to do:
+We now need to complete a tutorial that used Flask and a SQLite database to read data from the database and display it on web pages in Repl. 
+
+[Python Flask tutorial](https://docs.google.com/document/d/1bM1MES_27XFF7hoHZEr7GCqr2WogTSGDEYFBxDf7z5g/edit#heading=h.7b9b5zyrfapf)
+
+
+
 The Flask tutorial was useful - but used an externally created database. The SQlAlchemy tutorial created a database, but was not connected to website (Graphical User Interface, or GUI). We are going to combine these two together into a mini-project - later we will add the ability to edit the data.
 
-## For you to do
+## For you to do  - a bit harder
 
 To do this you **must have first completed** both the Python Flask tutorial and the SQLAlchemy tutorial.
 
