@@ -3,7 +3,7 @@
 We are very close to having the technical/code to make a working website. So far we have:
 1. Revised L2 Python
 1. Learned about L3 Python including classes and reading/writing to files
-1. Followed a tutorial on SQLAlchemy that allows you to create and manage a SQL database using only Python code, as well as create objects (of classes from entries in the database). [Link to SQL notes here.](https://github.com/tstorrnetnz/teaching2023/wiki/T2-W2-Databases#sqlalchemy)
+1. Followed a tutorial on SQLAlchemy that allows you to create and manage a SQL database using only Python code, as well as create objects (of classes from entries in the database). [Link to SQL notes here.](https://github.com/tstorrnetnz/teaching2024/wiki/T1W8-Databases#sqlalchemy)
 
 To be ready for your assessment we also need to be able to:
 1. Take input from a web page so that it changes/edits data in the database. This uses Python Flask
