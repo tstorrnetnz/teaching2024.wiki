@@ -13,22 +13,6 @@ The due date for the project is **Friday 16 August 2024**.
 
 The assessment can be found [can be found here.](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/DTHM_3_7A_3_8A_2023_student_version.pdf)
 
-## Learning Aim: Choose a suitable project for your assessment
-
-
-Ideally, you will be able to complete a project of your choice. Otherwise, your teacher will have to choose one for you!
-
-A good project idea:
-* Is relevant to you
-* Solves a genuine problem for a stakeholder
-* Has an easily accessible stakeholder
-* Has a very small list of essential features (just the bare minimum to get it working)
-* Has a larger list of non-essential features
-* Is capable of “ticking off’ the assessment criteria
-* Is realistically capable of being completed in the time available
-* Is doable by you!
-
-In my experience, poor project ideas tend to be ones that are too complex, or with stakeholders that are difficult to get hold of or communicate with.
 
 ## Learning Aim: Choose a suitable project for your assessment
 
