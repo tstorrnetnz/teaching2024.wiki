@@ -7,6 +7,20 @@
 
 [T1W2 Functions, Conditionals & Fruitful Functions](https://github.com/tstorrnetnz/teaching2024/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions)
 
+[T1W3 Iteration](https://github.com/tstorrnetnz/teaching2024/wiki/T1W3-Iteration)
+
+[T1W4 Strings](https://github.com/tstorrnetnz/teaching2024/wiki/T1W4-Strings)
+
+[T1W5 Tuples and Lists](https://github.com/tstorrnetnz/teaching2024/wiki/T1W5-Tuples-and-Lists)
+
+[T1W6 Files and Modules](https://github.com/tstorrnetnz/teaching2024/wiki/T1W6-Files-&-Modules)
+
+[T1W7 Classes and Objects](https://github.com/tstorrnetnz/teaching2024/wiki/T1W7-Classes-&-Objects)
+
+[T1W8 Databases](https://github.com/tstorrnetnz/teaching2024/wiki/T1W8-Databases)
+
+[T1W9 Python Flask](https://github.com/tstorrnetnz/teaching2024/wiki/T1W9-Python-Flask)
+
 ### Project
 
 [T1W10 Project Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/T1-W10-Project-Introduction)
