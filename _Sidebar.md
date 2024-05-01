@@ -23,4 +23,4 @@
 
 ### Project
 
-[T1W10 Project Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/T1-W10-Project-Introduction)
+[T2W1 Project Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/T2-W1-Project-Introduction)
