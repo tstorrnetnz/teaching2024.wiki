@@ -28,3 +28,5 @@
 [T2W2 Project Tools - Kanban boards](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-tools-%E2%80%90-Kanban-boards)
 
 [T2W2 Project Tools - Github](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-Tools--%E2%80%90-Github)
+
+[T2W2 Example Project Log](https://github.com/tstorrnetnz/teaching2024/wiki/T2W3-Example-Project-Log)
