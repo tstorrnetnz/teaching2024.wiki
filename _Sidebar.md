@@ -1,5 +1,5 @@
 
-### Revision & Content
+## Revision & Content
 
 [Home](https://github.com/tstorrnetnz/teaching2024/wiki)
 
@@ -21,12 +21,14 @@
 
 [T1W9 Python Flask](https://github.com/tstorrnetnz/teaching2024/wiki/T1W9-Python-Flask)
 
-### Project
+## Project
 
-[T2W1 Project Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/T2-W1-Project-Introduction)
+[Project Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/T2-W1-Project-Introduction)
 
-[T2W2 Project Tools - Kanban boards](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-tools-%E2%80%90-Kanban-boards)
+### Project Tools
 
-[T2W2 Project Tools - Github](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-Tools--%E2%80%90-Github)
+[Kanban boards](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-tools-%E2%80%90-Kanban-boards)
 
-[T2W2 Example Project Log](https://github.com/tstorrnetnz/teaching2024/wiki/T2W3-Example-Project-Log)
+[Github](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-Tools--%E2%80%90-Github)
+
+[Example Project Log](https://github.com/tstorrnetnz/teaching2024/wiki/T2W3-Example-Project-Log)
