@@ -9,5 +9,5 @@ Repl [has a useful guide to linking with Github.](https://docs.replit.com/catego
 1. The first step is to [connect Replit to Github.](https://docs.replit.com/programming-ide/using-git-on-replit/connect-github-to-replit) You will need to follow these instructions (obviously use your github username/password).
 1. Next, create a repl for your project - give it a sensible name!
 1. Then write just one line of comment (so that we have something to save - also called commit or push to Github)
-1. Finally using the [Github pane within replit](https://docs.replit.com/programming-ide/using-git-on-replit/use-gui) connect your current repl to your projects repository in Github, by pasting the URL of your Github repository in the appropriate place.
+1. Finally using the [Github pane within replit](https://docs.replit.com/programming-ide/using-git-on-replit/use-gui) connect your current repl to your projects repository in Github, by pasting the URL of your Github repository in the appropriate place. Note that the URL of the repository is not the URL of the Github page [ - explanation here.](https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository)
 1. Use the Github pane to make a commit to Github.
