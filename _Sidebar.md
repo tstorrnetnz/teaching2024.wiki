@@ -32,3 +32,5 @@
 [Github](https://github.com/tstorrnetnz/teaching2024/wiki/T2W2-Project-Tools--%E2%80%90-Github)
 
 [Example Project Log](https://github.com/tstorrnetnz/teaching2024/wiki/T2W3-Example-Project-Log)
+
+[Project Checklist](https://github.com/tstorrnetnz/teaching2024/wiki/Project-Checklist)
