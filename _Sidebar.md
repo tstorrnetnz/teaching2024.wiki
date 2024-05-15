@@ -38,4 +38,6 @@
 ### Project Techniques (useful Python things)
 [People & Things](https://github.com/tstorrnetnz/teaching2024/wiki/People-and-Things-example)
 
-[Adding & storing images in Flask](https://github.com/tstorrnetnz/teaching2024/wiki/Adding-&-storing-images-in-Flask)
+[Adding & Storing Images in Flask](https://github.com/tstorrnetnz/teaching2024/wiki/Adding-&-storing-images-in-Flask)
+
+[Databases - One-to-Many Relationships](https://github.com/tstorrnetnz/teaching2024/wiki/Databases-%E2%80%90-One%E2%80%90to%E2%80%90Many-relationships)
