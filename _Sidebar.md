@@ -36,3 +36,4 @@
 [Project Checklist](https://github.com/tstorrnetnz/teaching2024/wiki/Project-Checklist)
 
 ### Project Techniques (useful Python things)
+[People & Things](https://github.com/tstorrnetnz/teaching2024/wiki/People-and-Things-example)
