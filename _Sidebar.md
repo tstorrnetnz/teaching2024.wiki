@@ -34,3 +34,5 @@
 [Example Project Log](https://github.com/tstorrnetnz/teaching2024/wiki/T2W3-Example-Project-Log)
 
 [Project Checklist](https://github.com/tstorrnetnz/teaching2024/wiki/Project-Checklist)
+
+### Project Techniques (useful Python things)
