@@ -10,10 +10,10 @@ This is an example of using Flask and SQLAlchemy of some of the skills that you 
 **It is not an example project!**
 
 It demonstrates some very useful techniques:
-* Checking if the database exists
-* Creating people objects (from the people class) and adding them to the database using SQLAlchemy
-* The ability to edit a person once they have been created - by using a custom url for the person being created
-* The ability to delete a person
+*** Checking if the database exists**
+*** Creating people objects (from the people class) and adding them to the database using SQLAlchemy**
+*** The ability to edit a person once they have been created - by using a custom url for the person being created**
+*** The ability to delete a person**
 
 What has not been done (but should be OK to do):
 * Same for thing objects as people
