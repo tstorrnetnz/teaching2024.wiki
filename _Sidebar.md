@@ -37,3 +37,5 @@
 
 ### Project Techniques (useful Python things)
 [People & Things](https://github.com/tstorrnetnz/teaching2024/wiki/People-and-Things-example)
+
+[Adding & storing images in Flask](https://github.com/tstorrnetnz/teaching2024/wiki/Adding-&-storing-images-in-Flask)
