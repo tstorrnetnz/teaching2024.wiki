@@ -12,5 +12,9 @@ Error prevention is not only a great technique to help your users, it is also re
 
 While it is possible to hand code input and error detection/correction from scratch, a much more efficient way to do this is using a Python Flask extension called WTForms. WTForms can handle data using the following input types:
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
