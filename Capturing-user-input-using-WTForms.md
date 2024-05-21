@@ -20,8 +20,8 @@ While it is possible to hand code input and error detection/correction from scra
 | Field Name | Description |
 | ------------- | ------------- |
 | StringField |	A text input field that represents a single line input for string values |
-TextAreaField 	A multi-line text input field that represents a textarea for entering longer text values.
-PasswordField 	A text input field that is specifically designed for password inputs, hiding the input text with asterisks or dots.
+| TextAreaField 	|A multi-line text input field that represents a textarea for entering longer text values |
+|PasswordField |	A text input field that is specifically designed for password inputs, hiding the input text with asterisks or dots|
 IntegerField 	A text input field that is designed for integer values, allowing only numeric input.
 DecimalField 	A text input field that is designed for decimal or floating-point values, allowing only numeric input with decimal point.
 BooleanField 	A checkbox input field that represents a boolean value, allowing the user to toggle between true and false.
