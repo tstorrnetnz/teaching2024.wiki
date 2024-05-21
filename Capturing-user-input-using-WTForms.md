@@ -12,10 +12,6 @@ Error prevention is not only a great technique to help your users, it is also re
 
 While it is possible to hand code input and error detection/correction from scratch, a much more efficient way to do this is using a Python Flask extension called WTForms. WTForms can handle data using the following input types:
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 | Field Name | Description |
 | ------------- | ------------- |
@@ -34,5 +30,9 @@ While it is possible to hand code input and error detection/correction from scra
 |SubmitField |	A submit button input field that represents a button for submitting the form|
 |FormField |	A nested form field that allows embedding one form within another form|
 |FieldList |	A dynamic list of fields that allows the user to add or remove multiple instances of a specific field|
+
+As well as having a way to create error dialogs and boxes.
+
+
 
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
