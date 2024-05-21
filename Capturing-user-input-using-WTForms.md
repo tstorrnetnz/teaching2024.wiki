@@ -17,4 +17,22 @@ While it is possible to hand code input and error detection/correction from scra
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+| Field Name | Description |
+| ------------- | ------------- |
+| StringField |	A text input field that represents a single line input for string values |
+TextAreaField 	A multi-line text input field that represents a textarea for entering longer text values.
+PasswordField 	A text input field that is specifically designed for password inputs, hiding the input text with asterisks or dots.
+IntegerField 	A text input field that is designed for integer values, allowing only numeric input.
+DecimalField 	A text input field that is designed for decimal or floating-point values, allowing only numeric input with decimal point.
+BooleanField 	A checkbox input field that represents a boolean value, allowing the user to toggle between true and false.
+DateField 	A text input field that is designed for date values, allowing the user to input dates in a specific format.
+DateTimeField 	A text input field that is designed for datetime values, allowing the user to input datetime in a specific format.
+SelectField 	A dropdown menu input field that allows the user to select a single value from a predefined list of options.
+SelectMultipleField 	A multiple-choice input field that allows the user to select multiple values from a predefined list of options.
+FileField 	A file upload input field that allows the user to upload a file to the server.
+HiddenField 	A hidden input field that is not visible to the user, but can store data that needs to be submitted with the form.
+SubmitField 	A submit button input field that represents a button for submitting the form.
+FormField 	A nested form field that allows embedding one form within another form.
+FieldList 	A dynamic list of fields that allows the user to add or remove multiple instances of a specific field.
+
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
