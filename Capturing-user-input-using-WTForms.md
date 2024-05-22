@@ -50,3 +50,5 @@ You should plan on using WTForms from the start of your project. While it will b
 * [Python and Flask - Web Forms with Flask-wtf (Youtube)](https://www.youtube.com/watch?v=-O9NMdvWmE8&t=326s) This is a youtube tutorial (6:41). Note that rather than using pip to install WTForms, search for it in packages (Flask-WTF)
 
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
+
+* [Very simple tutorial (no validation)](https://www.askpython.com/python-modules/flask/flask-wt-forms)
