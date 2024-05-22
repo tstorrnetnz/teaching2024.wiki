@@ -46,7 +46,7 @@ Error message using WTForms.
 You should plan on using WTForms from the start of your project. While it will be a little more time consuming than using the normal "simple" way of getting user input, the effort will very quickly pay off. Useful tutorial are listed below.
 
 ### WTForms tutorials
-* [https://dev.to/ritza/build-a-team-technical-challenge-website-with-replit-web-243l](Build a team technical challenge website with replit.web ) This tutorial uses replit to create a flask website that has both user logins/roles and WTForms. If you are having users roles in your site it would be a good one to complete. It does not use SQLalchemy for the database, but it would be easyish to change the tutorial to do that. Scroll down to see the WTForms part.
+* [Build a team technical challenge website with replit.web ](https://dev.to/ritza/build-a-team-technical-challenge-website-with-replit-web-243l) This tutorial uses replit to create a flask website that has both user logins/roles and WTForms. If you are having users roles in your site it would be a good one to complete. It does not use SQLalchemy for the database, but it would be easyish to change the tutorial to do that. Scroll down to see the WTForms part.
 * [Python and Flask - Web Forms with Flask-wtf (Youtube)](https://www.youtube.com/watch?v=-O9NMdvWmE8&t=326s) This is a youtube tutorial (6:41). Note that rather than using pip to install WTForms, search for it in packages (Flask-WTF)
 
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
