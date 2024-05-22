@@ -34,11 +34,17 @@ While it is possible to hand code input and error detection/correction from scra
 As well as having a way to create error dialogs/messages.
 
 ![FlaskForms1](https://github.com/tstorrnetnz/teaching2024/assets/17152303/92aa3b63-a2d4-47da-b108-1d4baf68640e)
+
 A form created using WTForms.
 
 ![FpMqj](https://github.com/tstorrnetnz/teaching2024/assets/17152303/91836263-befa-4cef-8fdb-e8c8c598b323)
+
 Error message using WTForms.
 
+## How to get started using WTForms
 
+You should plan on using WTForms from the start of your project. While it will be a little more time consuming than using the normal "simple" way of getting user input, the effort will very quickly pay off. Useful tutorial are listed below.
+
+### WTForms tutorials
 
 * [WTForms documentation](https://wtforms.readthedocs.io/en/3.1.x/)
