@@ -34,7 +34,7 @@ While it is possible to hand code input and error detection/correction from scra
 As well as having a way to create error dialogs and boxes.
 
 ![FlaskForms1](https://github.com/tstorrnetnz/teaching2024/assets/17152303/92aa3b63-a2d4-47da-b108-1d4baf68640e)
-
+A form created using WTForms.
 
 
 
