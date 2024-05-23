@@ -53,14 +53,14 @@ List what bugs were fixed and how.
 
 ### Bug Fixes
 
-`## Date e.g. 16 - 22 May
+`## Date e.g. 16 - 22 May`
 
-### What I did (programming)
+`### What I did (programming)`
 
-### Stakeholder Feedback/Meeting
+`### Stakeholder Feedback/Meeting`
 
-### Trialing/Improvements
+`### Trialing/Improvements`
 
-### Testing
+`### Testing`
 
-### Bug Fixes`
+`### Bug Fixes`
