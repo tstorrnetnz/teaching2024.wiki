@@ -52,3 +52,15 @@ List what bugs were fixed and how.
 ### Testing
 
 ### Bug Fixes
+
+`## Date e.g. 16 - 22 May
+
+### What I did (programming)
+
+### Stakeholder Feedback/Meeting
+
+### Trialing/Improvements
+
+### Testing
+
+### Bug Fixes`
