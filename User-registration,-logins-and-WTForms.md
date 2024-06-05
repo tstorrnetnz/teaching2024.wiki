@@ -1,4 +1,4 @@
-# Introduction
+##  Introduction
 
 The ability to control who is able to do or see certain things on your application (e.g. make posts) will be useful. This can be done by creating user accounts in Python Flask.
 
@@ -14,3 +14,7 @@ We will need to:
 1. Tag the pages that a logged in user can access, so that they can benefit from being logged in.
 
 Fortunately Python Flask can handle this relatively easily (in combination with WTForms)
+
+## Tutorial
+
+No single tutorial seems to cover exactly what we need, and no more. The repl here: [WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) is my attempt at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". It works quite well!
