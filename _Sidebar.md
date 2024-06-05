@@ -43,3 +43,5 @@
 [Databases - One-to-Many Relationships](https://github.com/tstorrnetnz/teaching2024/wiki/Databases-%E2%80%90-One%E2%80%90to%E2%80%90Many-relationships)
 
 [Capturing and validating user input using WTForms](https://github.com/tstorrnetnz/teaching2024/wiki/Capturing-user-input-using-WTForms)
+
+[User registration, logins and WTForms](https://github.com/tstorrnetnz/teaching2024/wiki/User-registration,-logins-and-WTForms)
