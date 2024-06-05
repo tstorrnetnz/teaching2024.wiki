@@ -18,3 +18,10 @@ Fortunately Python Flask can handle this relatively easily (in combination with 
 ## Tutorial
 
 No single tutorial seems to cover exactly what we need, and no more. The repl here: [WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) is my attempt at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". It works quite well!
+
+Here are my notes that I made as I was making the application. I suggest that you watch the video with my example alongside and see how I modified it to work.
+
+Some additional thoughts or improvements include:
+* To show or hide parts of a page depending on if a user is logged in or not, it looks like you can use a
+
+`current_user.is_authenticated()`  call see [How to show/hide navbar item based on custom decorator admin role (Stackoverflow)](https://stackoverflow.com/questions/66595437/how-to-show-hide-navbar-item-based-on-custom-decorator-admin-role)
