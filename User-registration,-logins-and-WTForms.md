@@ -22,4 +22,7 @@ No single tutorial seems to cover exactly what we need, and no more. The repl he
 Here are my notes that I made as I was making the application. I suggest that you watch the video with my example alongside and see how I modified it to work.
 
 Some additional thoughts or improvements include:
-* To show or hide parts of a page depending on if a user is logged in or not, it looks like you can use a `current_user.is_authenticated()`  call see [How to show/hide navbar item based on custom decorator admin role (Stackoverflow)](https://stackoverflow.com/questions/66595437/how-to-show-hide-navbar-item-based-on-custom-decorator-admin-role)
+1. To show or hide parts of a page depending on if a user is logged in or not, it looks like you can use a `current_user.is_authenticated()`  call see [How to show/hide navbar item based on custom decorator admin role (Stackoverflow)](https://stackoverflow.com/questions/66595437/how-to-show-hide-navbar-item-based-on-custom-decorator-admin-role)
+1. Creating different user roles within your application is certainly possible - see [Flask - role-based access control](https://www.geeksforgeeks.org/flask-role-based-access-control/).
+1. A more simple alternative for us though may be to not have all the pages on the menu (i.e. hide ones for not logged in users) and have a separate menu on the user dashboard page.
+1. Password resets are probably beyond what we require for Level 3 - it is possible - only the very enthusiastic should look at [Flask-Security-Too](https://flask-security-too.readthedocs.io/en/stable/features.html)
