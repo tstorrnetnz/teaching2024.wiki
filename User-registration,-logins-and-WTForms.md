@@ -22,6 +22,4 @@ No single tutorial seems to cover exactly what we need, and no more. The repl he
 Here are my notes that I made as I was making the application. I suggest that you watch the video with my example alongside and see how I modified it to work.
 
 Some additional thoughts or improvements include:
-* To show or hide parts of a page depending on if a user is logged in or not, it looks like you can use a
-
-`current_user.is_authenticated()`  call see [How to show/hide navbar item based on custom decorator admin role (Stackoverflow)](https://stackoverflow.com/questions/66595437/how-to-show-hide-navbar-item-based-on-custom-decorator-admin-role)
+* To show or hide parts of a page depending on if a user is logged in or not, it looks like you can use a `current_user.is_authenticated()`  call see [How to show/hide navbar item based on custom decorator admin role (Stackoverflow)](https://stackoverflow.com/questions/66595437/how-to-show-hide-navbar-item-based-on-custom-decorator-admin-role)
