@@ -20,7 +20,7 @@ Fortunately Python Flask can handle this relatively easily (in combination with 
 
 No single tutorial seems to cover exactly what we need, and no more. 
 
-The repl here: [WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) is my attempt at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". It works quite well!
+The repl here: [WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) is my attempt at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". The code from the youtube tutorial can It works quite well!
 
 Here are my notes that I made as I was making the application. I suggest that you watch the video with my example alongside and see how I modified it to work.
 
