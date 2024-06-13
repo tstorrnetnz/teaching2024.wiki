@@ -45,3 +45,5 @@
 [Capturing and validating user input using WTForms](https://github.com/tstorrnetnz/teaching2024/wiki/Capturing-user-input-using-WTForms)
 
 [User registration, logins and WTForms](https://github.com/tstorrnetnz/teaching2024/wiki/User-registration,-logins-and-WTForms)
+
+[Passing data to & from your web pages and main.py](https://github.com/tstorrnetnz/teaching2024/wiki/Passing-data-to-and-from-your-web-pages-and-main.py)
