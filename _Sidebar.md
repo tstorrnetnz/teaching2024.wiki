@@ -51,3 +51,8 @@
 [Sending Emails from Repl](https://github.com/tstorrnetnz/teaching2024/wiki/Sending-Emails-from-Repl)
 
 ## Externals
+[Introduction](https://github.com/tstorrnetnz/teaching2024/wiki/Externals#introduction)
+
+[91908 - Big Data](https://github.com/tstorrnetnz/teaching2024/wiki/Externals#91908-big-data)
+
+[91909 - Project](https://github.com/tstorrnetnz/teaching2024/wiki/Externals#91909-project)
