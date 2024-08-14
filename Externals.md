@@ -3,7 +3,7 @@ The externals (quick reminder 2 * 3 credits each), are a DCAT (digital test at s
 
 ## Assessment dates
 
-Week of 16 October 2023
+16/17 October 2024
 
 # 91908 Big Data
 
