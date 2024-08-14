@@ -38,12 +38,13 @@ Big data is often characterised by the three V's, which are:
 
 Sources of data include:
 * Social media platforms (Facebook, Twitter/X, Reddit, Tik Tok etc)
-* Purchasing data (Amazon, Aliexpress, Uber, Spotify etc)
+* Purchasing data (Amazon, Aliexpress, Uber, Spotify, Supermarkets etc)
 * Cellphone data (Geolocation)
 * Search engine data
 * Medical data
 * Internet of Things (IoT) data (examples include Fit Bit, Ring Security Devices, Appliances - Fridges, irrigation devices, weather stations etc)
 * Sensors (environmental data - weather/geo/waves/atmospheric)
+* Educational data
 
 Think of the 3 V's in the context of the above list - the volume, variety and velocity of data is difficult to imagine!
 
