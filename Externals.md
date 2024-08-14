@@ -165,7 +165,13 @@ These questions may ask you to:
 
 
 # Past Papers
-For the project external
+
+### For 91908 (Big Data)
+[2022 DCAT A](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2023/91908-cat-A-2023.pdf)
+
+[2022 DCAT B](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2023/91908-cat-B-2023.pdf)
+
+### For 91909 (Project)
 
 [2022](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2022/91909-exm-2022.pdf)
 
