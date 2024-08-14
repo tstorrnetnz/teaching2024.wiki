@@ -5,6 +5,8 @@ The externals (quick reminder 2 * 3 credits each), are a DCAT (digital test at s
 
 Week of 16 October 2023
 
+# 91908 Big Data
+
 ## Introduction
 
 Big data is the collection and analysis of massive amounts of digital data from a range of sources. Big data presents its own challenges and opportunities. This topic is of interest and concern for everyone. We will cover:
@@ -104,7 +106,7 @@ To make the analysis of big data faster, parallel computing is used. This allows
 Rather than analysing data of older/historical events, data stream analysis analyses data as it is happening - while the data is still a datastream. For example, fine tuning the advertising on a webpage as you are browsing the actual site.
 
 
-# Project
+# 91909 Project
 
 ## Introduction
 
